@@ -83,12 +83,6 @@
   </picture>
 </p>
 
-<details>
-<summary><b>📈 Contribution Graph 펼쳐보기</b></summary>
-<br>
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=tjdwns4570&bg_color=ffffff00&color=764ba2&line=667eea&point=f093fb&area=true&area_color=667eea&hide_border=true&title_color=764ba2" />
-</details>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:667eea,50:764ba2,100:f093fb&height=3" width="100%" />
 
 ## 🧩 Baekjoon
